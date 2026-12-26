@@ -86,7 +86,7 @@ export default function BarkAndSparkleSite() {
             </div>
           </div>
           <div className="about-visuals">
-            <img src="/uploads/IMG_3008.jpeg" alt="Bark & Sparkle groomed dog" style={{ width: "100%", aspectRatio: "5 / 3", objectFit: "cover", objectPosition: "50% 20%" }} />
+            <img src="/uploads/IMG_3008.jpeg" alt="Bark & Sparkle salon seating area" style={{ width: "100%", aspectRatio: "5 / 3", objectFit: "cover", objectPosition: "50% 20%" }} />
             <img src="/uploads/IMG_3322.PNG" alt="Another Bark & Sparkle groom" style={{ width: "100%", aspectRatio: "5 / 3", objectFit: "cover", objectPosition: "50% 20%" }} />
           </div>
         </div>
