@@ -30,7 +30,7 @@ export default function BarkAndSparkleSite() {
     <div>
       <div className="header-top">
         <div className="container bar">
-          <span className="small">AKC Safety Certified • Pet First Aid & CPR Certified</span>
+          <span className="small">Cage-free grooming • Pet First Aid & CPR Certified</span>
           <div style={{ display: "flex", gap: "10px", alignItems: "center" }}>
             <a className="und" href="sms:+16266701270?&body=Hi%20Bark%20%26%20Sparkle%2C%20I%27d%20like%20to%20book%20a%20groom%20for%20my%20dog.">Text us</a>
             <span className="small" style={{ opacity: 0.6 }}>|</span>
@@ -42,7 +42,7 @@ export default function BarkAndSparkleSite() {
       <header className="header">
         <div className="container row">
           <a href="#home" className="brand">
-            <img src="/uploads/Logo_transparent.png" alt="Bark & Sparkle Logo" />
+            <img src="/uploads/bark-and-sparkle-logo.png" alt="Bark and Sparkle Pet Grooming logo" style={{ height: 68, width: 68, objectFit: "contain" }} />
             <span>Bark & Sparkle</span>
           </a>
           <nav className="nav">
@@ -56,17 +56,18 @@ export default function BarkAndSparkleSite() {
       <section id="home" className="hero">
         <div className="container split">
           <div>
-            <h1>Gentle, safety-first grooming in San Dimas.</h1>
-            <p className="lead">Small breeds up to 40 lbs. Calm handling and beautiful finishes — with AKC S.A.F.E. certification.</p>
+            <h1>Gentle, cage-free grooming in San Dimas.</h1>
+            <p className="lead">Personalized care, calm handling and beautiful finishes in a cage-free salon.</p>
             <div className="ctas">
               <a className="btn btn-primary" href="sms:+16266701270?&body=Hi%20Bark%20%26%20Sparkle%2C%20I%27d%20like%20to%20book%20a%20groom.">Text us</a>
               <a className="btn btn-outline" href="tel:6266701270">Call (626) 670-1270</a>
               <a className="btn" href="#contact">Message form</a>
             </div>
             <div className="pills" style={{ marginTop: 14 }}>
-              <span className="pill">AKC S.A.F.E. Certified</span>
+              <span className="pill">Cage-free grooming</span>
               <span className="pill">Pet First Aid & CPR</span>
-              <span className="pill">Tue–Sat 9–5 • San Dimas</span>
+              <span className="pill">Tue–Sat: 9 AM–5 PM</span>
+              <span className="pill">Sun & Mon: By appointment only</span>
             </div>
           </div>
           <div>
@@ -79,15 +80,15 @@ export default function BarkAndSparkleSite() {
         <div className="container split about">
           <div>
             <h2>About Bark & Sparkle</h2>
-            <p className="lead">We believe every pup deserves to shine. Our boutique grooming salon focuses on small breeds up to 40 lbs with a gentle, safety-first approach.</p>
+            <p className="lead">We believe every pup deserves to shine. Our boutique salon provides personalized, cage-free grooming with a gentle, safety-first approach.</p>
             <div className="badge-row">
-              <span className="badge">✓ AKC Safety Certified</span>
+              <span className="badge">✓ Cage-free grooming</span>
               <span className="badge">✓ Pet First Aid & CPR</span>
             </div>
           </div>
           <div className="about-visuals">
-            <img src="/uploads/AKC_Salon_Cert.png" alt="AKC Salon Badge" />
-            <img src="/uploads/AKC_Certificate.jpeg" alt="AKC Certificate" />
+            <img src="/uploads/IMG_3008.jpeg" alt="Bark & Sparkle salon seating area" style={{ width: "100%", aspectRatio: "5 / 3", objectFit: "cover", objectPosition: "50% 20%" }} />
+            <img src="/uploads/IMG_3322.PNG" alt="Another Bark & Sparkle groom" style={{ width: "100%", aspectRatio: "5 / 3", objectFit: "cover", objectPosition: "50% 20%" }} />
           </div>
         </div>
       </section>
@@ -156,7 +157,8 @@ export default function BarkAndSparkleSite() {
               <div>📞 (626) 670-1270</div>
               <div>✉ barkandsparkle.info@gmail.com</div>
               <div>📍 311 S San Dimas Ave, San Dimas, CA 91773</div>
-              <div>🕘 Tue–Sat 9am–5pm</div>
+              <div>🕘 Tue–Sat: 9 AM–5 PM</div>
+              <div>📅 Sun & Mon: By appointment only</div>
             </div>
           </div>
 
@@ -179,7 +181,7 @@ export default function BarkAndSparkleSite() {
         <div className="container grid">
           <div>
             <div className="brand">Bark & Sparkle</div>
-            <p className="small">Gentle, safety-first grooming in San Dimas.</p>
+            <p className="small">Gentle, cage-free grooming in San Dimas.</p>
           </div>
           <div>
             <div className="small">Quick Links</div>
