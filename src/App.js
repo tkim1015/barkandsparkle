@@ -66,7 +66,8 @@ export default function BarkAndSparkleSite() {
             <div className="pills" style={{ marginTop: 14 }}>
               <span className="pill">Cage-free grooming</span>
               <span className="pill">Pet First Aid & CPR</span>
-              <span className="pill">Tue–Sat 9–5 • San Dimas</span>
+              <span className="pill">Tue–Sat: 9 AM–5 PM</span>
+              <span className="pill">Sun & Mon: By appointment only</span>
             </div>
           </div>
           <div>
@@ -156,7 +157,8 @@ export default function BarkAndSparkleSite() {
               <div>📞 (626) 670-1270</div>
               <div>✉ barkandsparkle.info@gmail.com</div>
               <div>📍 311 S San Dimas Ave, San Dimas, CA 91773</div>
-              <div>🕘 Tue–Sat 9am–5pm</div>
+              <div>🕘 Tue–Sat: 9 AM–5 PM</div>
+              <div>📅 Sun & Mon: By appointment only</div>
             </div>
           </div>
 
