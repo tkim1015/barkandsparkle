@@ -42,7 +42,7 @@ export default function BarkAndSparkleSite() {
       <header className="header">
         <div className="container row">
           <a href="#home" className="brand">
-            <img src="/uploads/Logo_transparent.png" alt="Bark & Sparkle Logo" />
+            <img src="/uploads/bark-and-sparkle-logo.png" alt="Bark and Sparkle Pet Grooming logo" style={{ height: 68, width: 68, objectFit: "contain" }} />
             <span>Bark & Sparkle</span>
           </a>
           <nav className="nav">
