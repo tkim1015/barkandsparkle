@@ -9,12 +9,11 @@ export default function BarkAndSparkleSite() {
     "/uploads/IMG_2782.jpeg",
     "/uploads/IMG_3943.jpeg",
     "/uploads/IMG_4252.jpeg",
-    "/uploads/IMG_5117.jpeg",
     "/uploads/IMG_5121.jpeg",
+    "/uploads/IMG_3008.jpeg",
   ];
 
   const morePhotos = [
-    "/uploads/IMG_3008.jpeg",
     "/uploads/IMG_3322.PNG",
     "/uploads/IMG_3263.png",
     "/uploads/IMG_3560.png",
